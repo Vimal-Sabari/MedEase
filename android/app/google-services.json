@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "714790167801",
+    "project_id": "medease-c8430",
+    "storage_bucket": "medease-c8430.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:714790167801:android:1272698afd76beef786e28",
+        "android_client_info": {
+          "package_name": "com.example.medEase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwij14d9pUsnenZBwHXoX-tYNsD-l10kw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
